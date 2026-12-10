@@ -2,6 +2,8 @@
 
 [中文版本](./README.cn.md)
 
+> ⚠️ This project is archived.
+
 pathos - CLI for editing a PATH env variable
 
 [![x-cmd/install — pathos Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/pathos.svg)](https://x-cmd.com/install/pathos)
@@ -38,12 +40,12 @@ Total: **309** lines of code across **2** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-12 | 0 | 0 | 0 | 0 | 0 | 1 |
-| 360d | 2025-12-14 | 0 | 0 | 0 | 0 | 0 | 2 |
-| last720d | 2024-12-19 | 0 | 0 | 0 | 0 | 0 | 2 |
+| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-13 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 360d | 2025-12-15 | 0 | 0 | 0 | 0 | 0 | 2 |
+| last720d | 2024-12-20 | 0 | 0 | 0 | 0 | 0 | 2 |
 
 ## Improve this data
 
@@ -54,4 +56,4 @@ Install metadata for pathos lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:44:45Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:15:23Z._
